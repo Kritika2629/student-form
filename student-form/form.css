@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body{
+    height: 100%;
+    width: 100%;
+    font-size:18px;
+    background: #f2f2f2;
+}
+.container{
+    background-color: white;
+    width:500px;
+    padding: 25px;
+    margin: 50px auto 0;
+    border-top: 5px solid blue;
+    box-shadow:0 4px 8px rgba(67, 62, 62, 0.2); ;
+}
+.container h2{
+    font-size: 24px;
+    line-height: 24px;
+    padding: 30px;
+    text-align: center;
+}
+.input-name{
+    width: 90%;
+    position: relative;
+    margin: 20px auto;
+    overflow: hidden;
+}
+.name{
+    width: 45%;
+    padding: 8px 0 8px 40px;  
+    
+}
+.input-name span{
+    margin-left: 35px;
+}
+.text-name{
+    width: 100%;
+     padding: 8px 0 8px 40px; 
+}
+
+.input-name i{
+    position: absolute;
+    width: 40px;
+    height: 35px%;
+    line-height: 35px;
+    text-align: center;
+    font-size: 18px;
+    color: blue;
+    border-right: 1px solid #cccccc;
+   
+}
+.text-name, .name{
+    border: 2px solid #cccccc;
+    outline: none;
+}
+.text-name:hover, .name:hover{
+    background-color: #f2f2f2;
+}
+.text-name:focus, .name:focus{
+    border: 1px solid blue;
+}
+.radio{
+margin-right: 4px;
+}
+.course{
+    display: inline-block;
+    width: 100%;
+    height: 35px;
+    padding: 0px 15px;
+    border: 2px solid #cccccc;
+    cursor: pointer;
+    outline: none;
+    color: #7b7b7b;
+    appearance: none;
+}
+.course:hover,.course:focus{
+     background-color: #f2f2f2;
+     color: blue;
+     border-color: blue;
+     outline: none;
+}
+.arrow{
+    position: absolute;
+    top: calc(40% );
+    right: 10px;
+    height: 0;
+    width: 0;
+    pointer-events: none;
+    border-width:10px 5px 0 5px ;
+    border-style: solid;
+    border-color:#7b7b7b transparent transparent transparent ;
+}
+.course:hover + .arrow, .course:focus + .arrow{
+border-top-color: blue;
+}
+.check-button{
+    margin-right: 15px;
+    position: relative;
+}
+.button{
+    background-color: blue;
+    color: white;
+    height: 35px;
+    line-height: 35px;
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+.button:hover{
+    background-color: green;
+}
+@media (max-width:480px)
+{
+    .container{
+        width: 100%;
+        padding: 5px;
+    }
+    .input-name{
+        margin-bottom: -10px;
+    }
+    .name{
+        width: 100%;
+        padding: 8px 0 8px 40px;
+        margin-bottom: 10px;
+    }
+    .input-name span{
+        padding: 0;
+        margin: 0;
+    }
+    .form-container{
+        width:100% ;
+        
+    }
+}
+
